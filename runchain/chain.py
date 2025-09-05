@@ -176,6 +176,7 @@ class Chain:
             snippet=f'runchain-{self.name}',
             force=True
         )
+        crondir.build()
     
     def run(self) -> bool:
         """
