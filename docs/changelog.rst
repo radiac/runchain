@@ -2,6 +2,14 @@
 Changelog
 =========
 
+0.2.2 - 2026-06-27
+------------------
+
+Feature:
+
+* Chain names now allow underscores (eg ``my_chain``)
+
+
 0.2.1 - 2025-09-05
 ------------------
 

@@ -86,6 +86,6 @@ def test_add_invalid_chain_name(runner, home_dir, test_script):
     """
     Test adding with invalid chain name.
     """
-    result = runner.invoke(cli, ["add", "invalid-name", str(test_script), "10"])
+    result = runner.invoke(cli, ["add", "invalid name", str(test_script), "10"])
     assert result.exit_code != 0
-    assert "must contain only lowercase letters" in result.output
+    assert "must start with a letter and contain only lowercase letters and underscores" in result.output

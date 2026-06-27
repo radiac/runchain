@@ -35,6 +35,6 @@ def test_cron_invalid_chain_name(runner, home_dir):
     """
     Test scheduling with invalid chain name.
     """
-    result = runner.invoke(cli, ["cron", "invalid-name", "0 2 * * *"])
+    result = runner.invoke(cli, ["cron", "invalid name", "0 2 * * *"])
     assert result.exit_code != 0
-    assert "must contain only lowercase letters" in result.output
+    assert "must start with a letter and contain only lowercase letters and underscores" in result.output

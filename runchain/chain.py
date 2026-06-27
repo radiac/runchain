@@ -23,7 +23,7 @@ def list_chains(base_dir: Path | str | None = None) -> list[str]:
     
     chains = []
     for path in base_path.iterdir():
-        if path.is_dir() and re.match(r'^[a-z]+$', path.name):
+        if path.is_dir() and re.match(r'^[a-z][a-z_]*$', path.name):
             chains.append(path.name)
     return sorted(chains)
 
@@ -39,8 +39,8 @@ class Chain:
             name: Name of the chain
             base_dir: Base directory for chains. Defaults to RUNCHAIN_PATH env var or ~/.runchain
         """
-        if not re.match(r'^[a-z]+$', name):
-            raise ChainError(f"Chain name '{name}' must contain only lowercase letters (a-z)")
+        if not re.match(r'^[a-z][a-z_]*$', name):
+            raise ChainError(f"Chain name '{name}' must start with a letter and contain only lowercase letters and underscores")
         
         self.name = name
         

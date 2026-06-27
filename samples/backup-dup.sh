@@ -14,7 +14,7 @@ LOCAL_ROOT="~/backup/"
 B2_URL="b2://$B2_KEY_ID:$B2_APP_KEY@$B2_BUCKET"
 
 # Clear out anything older than 90 days
-duplicity remove-older-than 90D -v9 --force $B2_URL
+uvx duplicity remove-older-than 90D -v9 --force $B2_URL
 
 # Perform the backup
 #
@@ -23,7 +23,7 @@ duplicity remove-older-than 90D -v9 --force $B2_URL
 # * To exclude files in ~/backup, add: --exclude  '**/.git'
 #
 # For more options see https://duplicity.gitlab.io/stable/duplicity.1.html
-/usr/bin/duplicity \
+uvx duplicity \
     --verbosity 1 \
     --full-if-older-than 30D \
     --copy-links \

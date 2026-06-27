@@ -58,6 +58,6 @@ and are executed in alphabetical order. You can:
 - add with a number and custom name: ``runchain add mychain script.sh 25-backup`` → ``25-backup``
 - add scripts that already have numbers: ``runchain add mychain 30-deploy.sh``
 
-Chain names must contain only lowercase letters (a-z).
+Chain names must start with a letter and contain only lowercase letters and underscores.
 
 For full command line options, see :doc:`commands`.

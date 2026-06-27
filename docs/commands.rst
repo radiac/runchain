@@ -47,7 +47,7 @@ where:
   * Full name starting with ``NN-`` (e.g., ``20-backup``) - uses exact name
   * If omitted - script basename must already follow ``NN-*`` format
 
-Chain names must contain only lowercase letters (a-z).
+Chain names must start with a letter and contain only lowercase letters and underscores.
 
 Examples
 --------

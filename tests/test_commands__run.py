@@ -92,9 +92,9 @@ def test_run_invalid_chain_name(runner, home_dir):
     """
     Test running with invalid chain name.
     """
-    result = runner.invoke(cli, ["run", "invalid-name"])
+    result = runner.invoke(cli, ["run", "invalid name"])
     assert result.exit_code != 0
-    assert "must contain only lowercase letters" in result.output
+    assert "must start with a letter and contain only lowercase letters and underscores" in result.output
 
 
 def test_run_empty_chain(mock_subprocess, runner, home_dir):
